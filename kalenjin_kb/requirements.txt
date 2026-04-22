@@ -1,0 +1,22 @@
+# Core
+python-dotenv>=1.0.0
+
+# Audio transcription
+openai-whisper>=20231117
+# Alternative for speed (uncomment if preferred):
+# faster-whisper>=1.0.0
+
+# Vector database
+chromadb>=0.4.22
+
+# Embeddings — multilingual model that handles Swahili reasonably
+sentence-transformers>=2.5.0
+
+# LLM orchestration
+ollama>=0.1.7
+
+# Interface
+gradio>=4.20.0
+
+# Data handling
+pandas>=2.0.0

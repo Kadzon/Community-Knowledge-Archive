@@ -1,0 +1,4 @@
+source_id,filename,source_type,speaker_name,speaker_role,location,date_recorded,language,topic,permissions,consent_given,notes
+EXAMPLE_001,2026-04-15_elder-kiprop_proverbs_nandi.m4a,audio,Elder Kiprop,elder,Nandi County,2026-04-15,kalenjin-nandi,proverbs,public,yes,Recorded at his home during afternoon conversation
+EXAMPLE_002,2026-04-16_aunt-chebet_kinship_kiswahili.m4a,audio,Aunt Chebet,family,Eldoret,2026-04-16,kiswahili,kinship terms,family-only,yes,Explained in Kiswahili since she switches between languages
+EXAMPLE_003,field_notes_plant_knowledge.txt,text,Multiple contributors,mixed,Kericho,2026-03-20,english,medicinal plants,public,yes,Summary notes from community workshop — cite individual contributors in text
